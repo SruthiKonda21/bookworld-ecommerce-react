@@ -1,0 +1,22 @@
+
+@import "tailwindcss";
+
+/* * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+} */
+
+body {
+  background-color: #fffcf7;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #263238;
+}
+
+button {
+  cursor: pointer;
+}
+
+html {
+  scroll-behavior: smooth;
+}
